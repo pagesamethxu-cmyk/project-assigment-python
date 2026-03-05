@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Nhor Davit",
+        "id": "12",
+        "class": 1,
+        "gender": "M",
+        "age": 7
+    },
+    {
+        "name": "Korb sameth",
+        "id": "01",
+        "class": 12,
+        "gender": "M",
+        "age": 18
+    },
+    {
+        "name": "Khoun Nimol",
+        "id": "02",
+        "class": 12,
+        "gender": "F",
+        "age": 18
+    },
+    {
+        "name": "Kem Vistin",
+        "id": "03",
+        "class": 12,
+        "gender": "M",
+        "age": 18
+    },
+    {
+        "name": "Phan Raksa",
+        "id": "05",
+        "class": 12,
+        "gender": "M",
+        "age": 18
+    }
+]
